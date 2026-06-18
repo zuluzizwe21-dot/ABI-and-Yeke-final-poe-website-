@@ -1,0 +1,6 @@
+
+.fade-in{animation:fadeIn .8s ease-in;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+#lightboxModal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.8);padding:40px}
+#lightboxModal img{max-width:90%;max-height:90%;display:block;margin:auto}
+.search-box{padding:10px;width:100%;max-width:400px}

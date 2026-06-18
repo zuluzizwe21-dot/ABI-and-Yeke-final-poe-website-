@@ -1,0 +1,263 @@
+</DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacts</title>
+  <link rel="stylesheet" type="text/css" href="style contact1.css">
+
+</head>
+<body>
+
+<header>
+    <img src="photos/logo.png" alt="Logo" style ="width: 240px; height: 200px;">
+    <h1>Abi & Yeke Academy of Learning</h1>
+    <nav>
+      <head>
+    <meta charset="UTF-8">
+    <title>Dropdown Navigation</title>
+    <link rel="stylesheet" type="text/css" href="style contact2.css">
+    
+    <script>
+       
+        function goToPage(selectElement) {
+            const url = selectElement.value;
+            if (url) {
+                window.location.href = url; 
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <h2>Select a Page to Visit</h2>
+
+    <select onchange="goToPage(this)">
+        <option value=""> ≡ </option>
+        <option value="application.html">Application</option>
+        <option value="homepage3.html">Home Page</option>
+        <option value="news.html">News</option>
+        <option value="services.html">Services</option>
+        <option value="about.html">About Us</option>
+    </select>
+
+</body>
+    </nav>
+</header>
+<hr>
+<body style="background-image: url(photos/gg.webp); background-repeat: no-repeat; background-size: cover;">
+
+</body>
+<head>
+  <title>Image with Info List</title>
+<link rel="stylesheet" type="text/css" href="style contact3.css">
+  
+</head>
+
+<body>
+
+<div class="container">
+  
+  
+  <img src="photos/pa.jpg" alt="Profile Image">
+
+  
+  <div class="info">
+    <h2>Information</h2>
+    
+    <ul>
+      <li>Name: Sibusiso Antiochus Mngomezulu</li>
+      <li>Age: 60</li>
+      <li>Position: Chairperson </li>
+      <li>Number: 0726611311</li>
+      <li>Email: mngomezulu.sibusiso@gmail.com</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</body>
+<head>
+  <title>Image with Info List</title>
+<link rel="stylesheet" type="text/css" href="style contact4.css">
+ 
+</head>
+
+<body>
+
+<div class="container">
+  
+ 
+  <img src="photos/dum.jpg" alt="Profile Image">
+
+  
+  <div class="info">
+    <h2>Information</h2>
+    
+    <ul>
+      <li>Name: Dumsane Joseph Mngomezulu</li>
+      <li>Age: 71</li>
+      <li>Position: Deputy Chairperson </li>
+      <li>Number: 0670495868</li>
+      <li>Email: logandgeneraltrading@gmail.com</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</body>
+<head>
+  <title>Image with Info List</title>
+<link rel="stylesheet" type="text/css" href="style contact5.css">
+  
+</head>
+
+<body>
+
+<div class="container">
+  
+
+  <img src="photos/mkhize.jpg" alt="Profile">
+
+  <div class="info">
+    <h2>Information</h2>
+    
+    <ul>
+      <li>Name: Dr Nontobeko Mildred Mkhize</li>
+      <li>Age: 63</li>
+      <li>Position: Secretary </li>
+      <li>Number: 0834001433</li>
+      <li>Email: mildredmkhize@gmail.com</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</body>
+<head>
+  <title>Image with Info List</title>
+<link rel="stylesheet" type="text/css" href="style contact6.css">
+  
+</head>
+
+<body>
+
+<div class="container">
+  
+  
+  <img src="photos/siphu.jpg" alt="Profile Image">
+
+  
+  <div class="info">
+    <h2>Information</h2>
+    
+    <ul>
+      <li>Name: Siphuxolo Mngomezulu</li>
+      <li>Age: 30</li>
+      <li>Position: Deputy Secretary </li>
+      <li>Number: 0767550749</li>
+      <li>Email: siphuxolomngo@gmail.com</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</body>
+<head>
+  <title>Image with Info List</title>
+<link rel="stylesheet" type="text/css" href="style contact7.css">
+  
+</head>
+
+<body>
+
+<div class="container">
+  
+  
+  <img src="photos/sibongile.jpg" alt="Profile Image">
+
+ 
+  <div class="info">
+    <h2>Information</h2>
+    
+    <ul>
+      <li>Name: Sibongile Maria Thwala</li>
+      <li>Age: 68</li>
+      <li>Position: Treasurer </li>
+      <li>Number: 0834329420</li>
+      <li>Email: sbothwalas6@gamil.com</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</body>
+<head>
+  <title>Image with Info List</title>
+<link rel="stylesheet" type="text/css" href="style contact8.css">
+  
+</head>
+
+<body>
+
+<div class="container">
+  
+ 
+  <img src="photos/ee.avif" alt="Profile Image">
+
+ 
+  <div class="info">
+    <h2>Information</h2>
+    
+    <ul>
+      <li>Name: Sithembile Skhosana</li>
+      <li>Age:24</li>
+      <li>Position: Administrator </li>
+      <li>Number: 0639822766</li>
+      <li>Email: sithembile.skhosana01@gmail.com</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</body>
+<head>
+  <title>Image with Info List</title>
+<link rel="stylesheet" type="text/css" href="style contact9.css">
+  
+</head>
+
+<body>
+
+<div class="container">
+  
+
+  <img src="photos/annie.jpg" alt="Profile Image">
+
+ 
+  <div class="info">
+    <h2>Information</h2>
+    
+    <ul>
+      <li>Name:Annie Thembile Mngomezulu</li>
+      <li>Age: 66</li>
+      <li>Position: Coordinator </li>
+      <li>Number: 0646648150</li>
+      <li>Email: dlakadlasthe@gmail.com</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+<footer>
+   <hr> 
+    <h1>ST10528241</h1>
+</footer>
+</html>

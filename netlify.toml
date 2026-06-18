@@ -1,0 +1,14 @@
+[[redirects]]
+  from = "/"
+  to = "/homepage3.html"
+  status = 302
+
+[[redirects]]
+  from = "/signup%20page.html"
+  to = "/signup-page.html"
+  status = 301
+
+[[redirects]]
+  from = "/signup page.html"
+  to = "/signup-page.html"
+  status = 301

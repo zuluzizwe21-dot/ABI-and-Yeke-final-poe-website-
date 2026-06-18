@@ -1,0 +1,76 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Header Styling */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #002147;
+}
+
+header img {
+    width: 150px;
+}
+
+/* Menu Container */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+/* Card Styling */
+.card {
+    text-decoration: none;
+    background-color: white;
+    width: 150px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    color: #002147;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.card:hover {
+    transform: scale(1.05);
+    background-color: #e6f0ff;
+}
+
+/* Card Images */
+.card img {
+    width: 60px;
+    margin-bottom: 10px;
+}
+
+/* Card Text */
+.card span {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #002147;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer hr {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    width: 80%;
+}
+
+footer p {
+    margin: 5px;
+}

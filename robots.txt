@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Allow: /signup%20page.html

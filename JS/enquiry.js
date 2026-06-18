@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const f=document.getElementById('enquiryForm');if(!f)return;f.addEventListener('submit',e=>{e.preventDefault();const r=document.getElementById('response');r.innerHTML='Enquiry submitted successfully.';});});

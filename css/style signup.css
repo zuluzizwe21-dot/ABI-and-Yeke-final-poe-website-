@@ -1,0 +1,202 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #001f3f,
+        #003566,
+        #00509d,
+        #7b2cbf
+    );
+}
+
+/* Main Layout */
+.page-container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Left Section */
+.welcome-section {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 80px;
+
+    color: white;
+}
+
+/* Logo */
+.logo {
+    width: 140px;
+    margin-bottom: 30px;
+}
+
+/* Heading */
+.welcome-section h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+/* Paragraph */
+.welcome-section p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 500px;
+    opacity: 0.9;
+}
+
+/* Right Section */
+.form-section {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px;
+}
+
+/* Signup Card */
+.signup-box {
+    width: 100%;
+    max-width: 430px;
+
+    padding: 50px;
+
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+
+    color: white;
+}
+
+/* Form Heading */
+.signup-box h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+    margin-bottom: 35px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Input Groups */
+.input-group {
+    margin-bottom: 25px;
+}
+
+/* Labels */
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* Inputs */
+.input-group input {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    background-color: rgba(255, 255, 255, 0.95);
+
+    outline: none;
+}
+
+/* Button */
+.signup-box button {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: white;
+    color: #003566;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.signup-box button:hover {
+    background-color: #dce6f2;
+    transform: translateY(-2px);
+}
+
+/* Login Link */
+.login-link {
+    margin-top: 25px;
+    text-align: center;
+}
+
+/* Link */
+.login-link a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+
+    .page-container {
+        flex-direction: column;
+    }
+
+    .welcome-section {
+        text-align: center;
+        padding: 40px;
+        align-items: center;
+    }
+
+    .welcome-section h1 {
+        font-size: 36px;
+    }
+
+    .welcome-section p {
+        font-size: 18px;
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+
+}

@@ -1,0 +1,179 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+/* Header */
+header {
+    background-color: #001f54;
+
+    text-align: center;
+
+    padding: 30px 20px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Logo */
+header img {
+    width: 240px;
+    height: 200px;
+
+    object-fit: contain;
+
+    display: block;
+
+    margin: 0 auto 15px auto;
+}
+
+/* Heading */
+header h1 {
+    font-size: 40px;
+
+    color: #ffffff;
+
+    margin-bottom: 20px;
+}
+
+/* Navigation Section */
+nav {
+    margin-top: 10px;
+}
+
+/* Dropdown Heading */
+nav h2 {
+    color: #d4af37;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+/* Dropdown Menu */
+select {
+    padding: 12px 18px;
+
+    font-size: 16px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: white;
+    color: #001f54;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+select:hover {
+    background-color: #d4af37;
+    color: #001f54;
+}
+
+/* Main Content */
+main {
+    flex: 1;
+
+    padding: 50px 20px;
+
+    display: flex;
+    justify-content: center;
+}
+
+/* Content Box */
+.content-box {
+    background: rgba(0, 31, 84, 0.85);
+
+    max-width: 1100px;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+
+    backdrop-filter: blur(5px);
+}
+
+/* Main Heading */
+.content-box h1 {
+    font-size: 42px;
+
+    color: #d4af37;
+
+    margin-bottom: 25px;
+
+    text-align: center;
+}
+
+/* Paragraph Styling */
+.content-box p {
+    font-size: 20px;
+
+    line-height: 1.9;
+
+    text-align: justify;
+}
+
+/* Footer */
+footer {
+    background-color: #001f54;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px 20px;
+
+    margin-top: auto;
+}
+
+/* Footer Line */
+footer hr {
+    border: 1px solid rgba(255,255,255,0.3);
+
+    width: 80%;
+
+    margin: 0 auto 20px;
+}
+
+/* Footer Text */
+footer p {
+    margin: 8px 0;
+
+    font-size: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .content-box {
+        padding: 25px;
+    }
+
+    .content-box h1 {
+        font-size: 32px;
+    }
+
+    .content-box p {
+        font-size: 17px;
+    }
+
+    header img {
+        width: 180px;
+        height: auto;
+    }
+
+}

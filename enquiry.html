@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Volunteer and Sponsor Enquiries | Abi & Yeke Academy</title>
+<meta name="description" content="Enquire about volunteer opportunities, sponsorship packages and community involvement.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/enhancements.css">
+<link rel="stylesheet" href="css/enquiry.css">
+<script defer src="JS/enquiry.js"></script>
+</head>
+<body>
+<header class="hero-title">
+<img src="photos/logo.png" alt="Abi & Yeke Academy Logo" width="120">
+<h1>Volunteer & Sponsor Enquiries</h1>
+<p>Partner with us to make a difference in education and community development.</p>
+<p><a href="homepage3.html">Home</a> | <a href="services.html">Services</a> | <a href="contact.html">Contact</a></p>
+</header>
+
+<div class="enquiry-container">
+<section class="enquiry-card">
+<h2>Submit an Enquiry</h2>
+<form id="enquiryForm" action="submit-enquiry" method="post">
+<div class="form-row">
+<div><label>Full Name *</label><input type="text" name="name" minlength="3" required></div>
+<div><label>Email Address *</label><input type="email" name="email" required></div>
+</div>
+<div class="form-row">
+<div><label>Phone Number *</label><input id="phone" type="tel" name="phone" placeholder="0XXXXXXXXX" required></div>
+<div><label>Preferred Contact Date</label><input type="date" name="date"></div>
+</div>
+<label>Enquiry Type *</label>
+<select name="interest" required>
+<option value="">Select Option</option>
+<option>Volunteer</option>
+<option>Sponsor</option>
+<option>Partnership</option>
+</select>
+<label>Message *</label>
+<textarea name="message" rows="6" minlength="20" required></textarea>
+<button type="submit">Submit Enquiry</button>
+</form>
+<div id="response"></div>
+</section>
+
+<aside class="info-card">
+<h2>What Happens Next?</h2>
+<ul>
+<li>Volunteer applications are reviewed within 3–5 business days.</li>
+<li>Sponsorship enquiries receive a tailored package and availability information.</li>
+<li>Our team will contact you using your preferred details.</li>
+</ul>
+<h3>Location</h3>
+<iframe src="https://maps.google.com/maps?q=Rosebank%20International%20Braamfontein&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="300" style="border:0"></iframe>
+</aside>
+</div>
+<p style="text-align:center"><a href="enquiry.html">Volunteer & Sponsor Enquiries</a></p></body></html>
